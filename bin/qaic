@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# SPDX-License-Identifier: BSD-3-Clause
+# Shim so the QAIC-style Makefile.am invocation `qaic -st -I../../inc inc/foo.idl`
+# resolves to this repo's Python implementation.
+exec python3 "$(dirname "$(readlink -f "$0")")/../qaic.py" "$@"

@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+
+# autoreconf backup
+testcases/configure~
+
+# autotools-generated in testcases/
+testcases/aclocal.m4
+testcases/autom4te.cache/
+testcases/compile
+testcases/config.log
+testcases/config.status
+testcases/configure
+testcases/config.guess
+testcases/config.sub
+testcases/depcomp
+testcases/install-sh
+testcases/missing
+testcases/Makefile
+testcases/Makefile.in
+testcases/**/Makefile
+testcases/**/Makefile.in
+testcases/**/.deps/
+
+# qaic-generated per-testcase (checked in only as templates via src/)
+testcases/*/*_stub.c
+testcases/*/*_skel.c
+testcases/*/[a-z]*.h
+!testcases/*/inc/*.h
+!testcases/util/util.h
+
+# build artifacts
+testcases/**/*.o
+testcases/**/*.so
+testcases/*/*_test
+testcases/util/*.o
